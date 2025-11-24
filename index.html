@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmandaPortfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">AmandaPortfolio</div>
+        <div class="menu">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- PROFILE -->
+    <div class="profile">
+        <img src="https://i.pinimg.com/736x/68/d5/10/68d5105822c4f033734abc585a52e079.jpg" alt="avatar">
+        <h1>AMANDA</h1>
+        <p class="subtitle">Hi! I'm Amanda, a third–semester university student majoring in Information Systems.</p>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I'm currently learning the basics of web development, UI/UX design, and small interactive projects for my coursework. I enjoy exploring how technology and design work together to create simple, clean, and user–friendly experiences.</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+            
+            <div class="project-card">
+                <img src="https://i.pinimg.com/1200x/17/06/c9/1706c9f16bd08eb5e03f1df3e0a94a1c.jpg">
+                <h3>UI/UX Design</h3>
+                <p>A collection of simple UI/UX design concepts created for coursework, focusing on clean layouts, soft colors, and user-friendly interfaces.</p>
+                <button class="btn" onclick="openProject(1)">View</button>
+            </div>
+
+            <div class="project-card">
+                <img src="https://i.pinimg.com/736x/47/cb/f9/47cbf9ba51cbf04e95dbdb4e326d7ab9.jpg">
+                <h3>Rock Paper Scissors</h3>
+                <p>A small and fun Rock–Paper–Scissors game made to explore basic coding logic and create a light, interactive experience.</p>
+                <button class="btn" onclick="openProject(2)">View</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Your name..." required>
+
+        <label>Your Email</label>
+        <input type="email" id="email" placeholder="Your email..." required>
+
+        <label>Subject</label>
+        <input type="text" id="subject" placeholder="Subject (optional)...">
+
+        <label>Your Message</label>
+        <textarea id="message" rows="5" placeholder="Please type your message here..." required></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+
+    <footer>
+        © 2025 AmandaPortfolio
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
